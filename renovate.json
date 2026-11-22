@@ -17,19 +17,6 @@
       "enabled": false
     },
     {
-      // linuxserver pushed a 20.04.1 image tag that they refuse to remove
-      "description": "Skip bad image versions for qbittorrent",
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["lscr.io/linuxserver/qbittorrent"],
-      "allowedVersions": "<10.0.0"
-    },
-    {
-      "description": "Only allow stable release tags for prowlarr (skip -nightly/-develop pre-releases)",
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["lscr.io/linuxserver/prowlarr"],
-      "allowedVersions": "/^\\d+\\.\\d+\\.\\d+$/"
-    },
-    {
       "description": "Fetch upstream changelogs for beets",
       "matchDatasources": ["docker"],
       "matchDepNames": ["lscr.io/linuxserver/beets"],
@@ -38,52 +25,12 @@
       "changelogUrl": "https://github.com/beetbox/beets"
     },
     {
-      "description": "Fetch upstream changelogs for jellyfin",
-      "matchDatasources": ["docker"],
-      "matchDepNames": ["lscr.io/linuxserver/jellyfin"],
-      "extractVersion": "^v?(?<version>\\d+\\.\\d+(?:\\.\\d+)?)$",
-      "sourceUrl": "https://github.com/jellyfin/jellyfin",
-      "changelogUrl": "https://github.com/jellyfin/jellyfin"
-    },
-    {
       "description": "Fetch upstream changelogs for lidarr",
       // lidarr tracks -nightly tags, so no extractVersion (it would break nightly matching)
       "matchDatasources": ["docker"],
       "matchDepNames": ["lscr.io/linuxserver/lidarr"],
       "sourceUrl": "https://github.com/Lidarr/Lidarr",
       "changelogUrl": "https://github.com/Lidarr/Lidarr"
-    },
-    {
-      "description": "Fetch upstream changelogs for prowlarr",
-      "matchDatasources": ["docker"],
-      "matchDepNames": ["lscr.io/linuxserver/prowlarr"],
-      "extractVersion": "^v?(?<version>\\d+\\.\\d+\\.\\d+)(?:\\.\\d+)?$",
-      "sourceUrl": "https://github.com/Prowlarr/Prowlarr",
-      "changelogUrl": "https://github.com/Prowlarr/Prowlarr"
-    },
-    {
-      "description": "Fetch upstream changelogs for qbittorrent",
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["lscr.io/linuxserver/qbittorrent"],
-      "extractVersion": "^(?:release-)?v?(?<version>\\d+\\.\\d+\\.\\d+)(?:\\.\\d+)?$",
-      "sourceUrl": "https://github.com/qbittorrent/qBittorrent",
-      "changelogUrl": "https://github.com/qbittorrent/qBittorrent"
-    },
-    {
-      "description": "Fetch upstream changelogs for radarr",
-      "matchDatasources": ["docker"],
-      "matchDepNames": ["lscr.io/linuxserver/radarr"],
-      "extractVersion": "^v?(?<version>\\d+\\.\\d+\\.\\d+)(?:\\.\\d+)?$",
-      "sourceUrl": "https://github.com/Radarr/Radarr",
-      "changelogUrl": "https://github.com/Radarr/Radarr"
-    },
-    {
-      "description": "Fetch upstream changelogs for sonarr",
-      "matchDatasources": ["docker"],
-      "matchDepNames": ["lscr.io/linuxserver/sonarr"],
-      "extractVersion": "^v?(?<version>\\d+\\.\\d+\\.\\d+)(?:\\.\\d+)?$",
-      "sourceUrl": "https://github.com/Sonarr/Sonarr",
-      "changelogUrl": "https://github.com/Sonarr/Sonarr"
     },
     {
       "description": "Only track stable ArchiSteamFarm releases (skip GitHub pre-releases)",
