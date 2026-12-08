@@ -1,3 +1,22 @@
-.env
-test/
+# Ignore everything by default
+*
+# Keep directories so the negations below can match files inside them
+!*/
+# Service data/config (also hides nested git repos inside config dirs)
 */config/
+# Files that belong in the repo (anchored to the repo root)
+!/.gitignore
+!/.env.example
+!/LICENSE
+!/README.md
+!/docker-compose.yaml
+!/renovate.json
+!/photos/.env.example
+!/asf/docker-compose.yaml
+!/beets/docker-compose.yaml
+!/droppedneedle/docker-compose.yaml
+!/lidarr/docker-compose.yaml
+!/navidrome/docker-compose.yaml
+!/photos/docker-compose.yaml
+!/slskd/docker-compose.yaml
+!/tailscale/docker-compose.yaml
