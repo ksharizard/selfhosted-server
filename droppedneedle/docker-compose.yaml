@@ -1,0 +1,26 @@
+services:
+  droppedneedle:
+    image: droppedneedle/droppedneedle:v3.4.0
+    container_name: droppedneedle
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - UMASK=027
+      - PORT=8688
+      - TZ=${TZ}
+      - SLSKD_DOWNLOADS_PATH=/data/torrents/slskd/complete
+    volumes:
+      - ./config:/app/config
+      - ./cache:/app/cache
+      - ./plugins:/app/plugins
+      - ${MEDIA_DIRECTORY}/imports:/app/imports
+      - ${MEDIA_DIRECTORY}:/data:rw
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      - "tsbridge.enabled=true"
+      - "tsbridge.service.port=8688"

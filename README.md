@@ -6,6 +6,7 @@ My selfhosted docker stack which I use on my laptop for random services.
 |---|---|
 | ArchiSteamFarm | Farms Steam cards and provides a CLI for Steam functions |
 | beets-flask | Web UI for beets music library management & tagging |
+| DroppedNeedle | Music request and discovery app that downloads via slskd and manages your library |
 | jellyfin | Media streaming server for movies, TV, and music |
 | Immich | Self-hosted photo and video backup & management |
 | Navidrome | Self-hosted music streaming server |

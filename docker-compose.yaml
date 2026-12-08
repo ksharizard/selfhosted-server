@@ -1,7 +1,8 @@
 include:
   - path: 'asf/docker-compose.yaml'
   - path: 'beets/docker-compose.yaml'
-  - path: 'beets-flask/docker-compose.yaml'
+  # - path: 'beets-flask/docker-compose.yaml'
+  - path: 'droppedneedle/docker-compose.yaml'
   - path: 'jellyfin/docker-compose.yaml'
   - path: 'lidarr/docker-compose.yaml'
   - path: 'navidrome/docker-compose.yaml'
@@ -10,6 +11,7 @@ include:
   # - path: 'prowlarr/docker-compose.yaml'
   # - path: 'qbittorrent/docker-compose.yaml'
   # - path: 'radarr/docker-compose.yaml'
+  # - path: 'radicale/docker-compose.yaml'
   # - path: 'seerr/docker-compose.yaml'
   - path: 'slskd/docker-compose.yaml'
   # - path: 'sonarr/docker-compose.yaml'
