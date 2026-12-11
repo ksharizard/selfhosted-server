@@ -1,0 +1,33 @@
+services:
+  soulbeet:
+    image: docker.io/docccccc/soulbeet:full@sha256:33d0500cbdff5633fa114f79d5c2d6b29ef32a337a611e5a9840dcdb9937604a
+    container_name: soulbeet
+    user: ${PUID}:${PGID}
+    environment:
+      - TZ=${TZ}
+      - DATABASE_URL=sqlite:/data/soulbeet.db
+      - DOWNLOAD_PATH=/downloads
+      - NAVIDROME_URL=http://navidrome:4533
+      - NAVIDROME_MUSIC_PATH=/music
+      - SLSKD_URL=http://slskd:5030
+      - SLSKD_API_KEY=${SLSKD_API_KEY:-}
+    volumes:
+      - ./config/soulbeet:/data
+      - ${MEDIA_DIRECTORY}/torrents/slskd/complete:/downloads
+      - ${MEDIA_DIRECTORY}/media/music:/music
+    depends_on:
+      - navidrome
+      - slskd
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      tsbridge.enabled: true
+      tsbridge.service.port: 9765
+      tsbridge.service.write_timeout: 0s
+      tsbridge.service.response_header_timeout: 0s
+      tsbridge.service.idle_conn_timeout: 300s
+      tsbridge.service.flush_interval: -1ms

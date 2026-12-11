@@ -17,6 +17,7 @@ My selfhosted docker stack which I use on my laptop for random services.
 | Seerr | Media request management for Jellyfin |
 | slskd | Soulseek music file sharing client |
 | Sonarr | TV series collection automation and management |
+| Soulbeet | Music downloader, library organizer, and player built on Navidrome and beets |
 | tsbridge | Tailscale mesh VPN integration for Docker containers |
 
 

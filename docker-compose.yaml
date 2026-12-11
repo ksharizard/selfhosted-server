@@ -15,4 +15,5 @@ include:
   # - path: 'seerr/docker-compose.yaml'
   - path: 'slskd/docker-compose.yaml'
   # - path: 'sonarr/docker-compose.yaml'
+  - path: 'soulbeet/docker-compose.yaml'
   - path: 'tailscale/docker-compose.yaml'

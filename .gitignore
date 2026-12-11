@@ -19,4 +19,5 @@
 !/navidrome/docker-compose.yaml
 !/photos/docker-compose.yaml
 !/slskd/docker-compose.yaml
+!/soulbeet/docker-compose.yaml
 !/tailscale/docker-compose.yaml
