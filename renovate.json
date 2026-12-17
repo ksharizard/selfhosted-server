@@ -8,8 +8,9 @@
   "gitAuthor": "Renovate Bot <bot@renovateapp.com>",
   "packageRules": [
     {
-      "matchUpdateTypes": ["major", "minor", "patch", "digest"],
-      "automerge": false
+      "matchUpdateTypes": ["minor", "patch"],
+      "matchCurrentVersion": "!/^0/",
+      "automerge": true
     },
     {
       "description": "Disable updates for immich postgres",
