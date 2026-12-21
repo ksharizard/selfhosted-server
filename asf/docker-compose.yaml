@@ -1,7 +1,7 @@
 services:
   archisteamfarm:
     container_name: asf
-    image: ghcr.io/justarchinet/archisteamfarm:7.0.1.2
+    image: ghcr.io/justarchinet/archisteamfarm:7.0.1.5
     environment:
       - ASF_UID=${PUID}
     volumes:
