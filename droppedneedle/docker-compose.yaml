@@ -1,6 +1,6 @@
 services:
   droppedneedle:
-    image: droppedneedle/droppedneedle:v3.4.0
+    image: droppedneedle/droppedneedle:v3.5.0
     container_name: droppedneedle
     environment:
       - PUID=${PUID}
