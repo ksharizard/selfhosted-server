@@ -3,7 +3,7 @@ name: immich
 services:
   immich-server:
     container_name: immich_server
-    image: ghcr.io/immich-app/immich-server:v4.0.0
+    image: ghcr.io/immich-app/immich-server:v4.0.1
     volumes:
       - ${UPLOAD_LOCATION}:/data
       - /etc/localtime:/etc/localtime:ro
@@ -33,7 +33,7 @@ services:
       tsbridge.service.flush_interval: -1ms
   immich-machine-learning:
     container_name: immich_machine_learning
-    image: ghcr.io/immich-app/immich-machine-learning:v4.0.0
+    image: ghcr.io/immich-app/immich-machine-learning:v4.0.1
     volumes:
       - model-cache:/cache
     env_file:
